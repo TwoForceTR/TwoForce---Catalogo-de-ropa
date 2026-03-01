@@ -1,0 +1,319 @@
+:root {
+    --male-blue: #84b6f4;
+    --female-pink: #f7bfd8;
+    --dark-purple: #62144c;
+}
+*{
+    box-sizing: border-box;
+}
+body { 
+    font-family: 'Poppins', 'Segoe UI', sans-serif; 
+    margin: 0; 
+    background-color: #fdfdfd; 
+    
+}
+
+.hidden { 
+    display: none; 
+}
+/* Menu */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 50px;      
+    height: auto;
+}
+.navbar { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    padding: .5rem 5%; 
+    background: var(--dark-purple); 
+    color: white;
+}
+.header-male .navbar { 
+    background: var(--male-blue); 
+}
+.header-female .navbar { 
+    background: var(--female-pink); 
+}
+.logo{
+    margin: 0;
+    padding: 0;
+    font-weight: bold;
+}
+.nav-links { 
+    list-style: none; 
+    display: flex; 
+    gap: 20px; }
+.nav-links a { 
+    color: white; 
+    text-decoration: none; 
+     
+}
+
+/* Home View */
+
+.main-title{
+    text-align: center;
+    color: var(--dark-purple);
+}
+.gender-selection { 
+    display: flex; 
+    justify-content: center; 
+    gap: 70px; 
+    padding: 50px; 
+}
+.card { 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center; 
+    cursor: pointer; 
+    transition: transform 0.3s; 
+    gap: 10px;
+
+}
+
+.btn-pink , .btn-blue {
+    font-family:'Poppins', 'Segoe UI', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 500;
+    background: transparent;
+    border: none;
+
+}
+.btn-pink{
+    color: var(--female-pink);
+}
+.btn-blue{
+    color: var(--male-blue);
+}
+.card:hover { 
+    transform: scale(1.05); 
+}
+.card img { 
+    border-radius: 15px; 
+    width: 300px; 
+}
+
+/* Grid de Productos */
+.catalog-title{
+    text-align: center;
+}
+.category-section {
+    padding: 20px 5%; 
+    }
+.products-grid { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); 
+    gap: 20px; }
+.product-card { 
+    border: 2px solid #eee; 
+    border-radius: 15px; 
+    padding: 15px; 
+    text-align: center; 
+}
+.tallas,.precio, .mayoreo{
+    margin: 5px 0;
+}
+.btn-details { 
+    border: none; 
+    border-radius: 20px; 
+    padding: 8px 20px; 
+    color: white; 
+    cursor: pointer; 
+}
+.male .btn-details{ 
+    background-color: var(--male-blue); 
+}
+.female .btn-details{ 
+    background-color: var(--female-pink); 
+}
+.product-img{
+    height: 200px ;
+}
+/**/
+/* Modal fondo oscuro */
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+/* Imagen grande */
+.modal-content {
+    max-width: 80%;
+    max-height: 80%;
+    border-radius: 10px;
+}
+
+/* Botón cerrar */
+#close-modal {
+    position: absolute;
+    top: 30px;
+    right: 50px;
+    font-size: 40px;
+    color: white;
+    cursor: pointer;
+}
+
+.hidden {
+    display: none;
+}
+/* Color del título principal del catálogo */
+.header-male ~ #app-container #catalog-title {
+    color: var(--male-blue);
+}
+
+.header-female ~ #app-container #catalog-title {
+    color: var(--female-pink);
+}
+
+/* Color de los títulos de categoría (H3) */
+.male .cat-name {
+    color: var(--male-blue);
+}
+
+.female .cat-name {
+    color: var(--female-pink);
+}
+
+/* Asegúrate de que estas reglas ya existentes estén así */
+.male .btn-details { 
+    background-color: var(--male-blue); 
+}
+.female .btn-details { 
+    background-color: var(--female-pink); 
+}
+
+
+/*-------------------------estilo de celulares -----*/
+@media screen and (max-width: 900px){
+    *{
+        box-sizing: border-box;
+    }
+    body{
+        width: 100%;
+       
+    }
+    .logo, #inicio{
+        display: none;
+    }
+    .nav-links{
+        width: 100%;
+        padding: 0;
+        gap:10;
+        justify-content: center;
+    }
+    .gender-selection{
+        width: 100%;
+        padding: auto;
+        
+        flex-direction: column;
+        gap: 20px;
+    }
+    .card img{
+        width: 250px;
+    }
+}
+.modal-container{
+    display:flex; 
+    gap:20px; 
+    justify-content:center; 
+    align-items:center;
+}
+.modal-content-wrapper {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    width: 90%;
+}
+
+.modal-img-split {
+    max-width: 45%; /* Para que quepan dos */
+    max-height: 70vh;
+    border-radius: 10px;
+    object-fit: contain;
+    background: white;
+}
+.footer{
+    background: var(--dark-purple);
+    color: white;
+    width: 100%;
+    padding: 0.5rem 0;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.footer a, .footer-male a, .footer-female a{
+    color: white;
+    text-decoration: none;
+}
+.footer-male { 
+    background-color: var(--male-blue) !important; 
+    color: white;
+    width: 100%;
+    padding: 0.5rem 0;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.footer-female { 
+    background-color: var(--female-pink) !important;
+    color: white;
+    width: 100%;
+    padding: 0.5rem 0;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+ }
+/* Ajuste para móviles */
+@media screen and (max-width: 900px) {
+    .modal-cards-container{
+        flex-direction: column;
+        align-items: center;
+    }
+    .modal-content-wrapper {
+        flex-direction: column;
+        overflow-y: auto;
+    }
+    .modal-img-split {
+        max-width: 90%;
+    }
+    .modal{
+        height: 100vh;
+        overflow-y: auto;
+    }
+    #modal-container{       
+        height: 90vh;
+        flex-direction: column;
+        inset: 0;
+        align-items: center; /* CAMBIO: Alinea al inicio para que el scroll empiece arriba */
+        justify-content: center;
+        overflow-y: auto;
+    }
+    .footer, .footer-male, .footer-female {
+        flex-direction: column;
+        gap: 5px;
+    }
+}
