@@ -1,0 +1,68 @@
+ <!DOCTYPE html><html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Two Force | Tienda Deportiva</title>
+    <link rel="icon" type="image/png" href="img/logoTF.png">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=photo_camera" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Miniver&family=Poiret+One&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header id="main-header">
+        <nav class="navbar">
+            <div class="logo">
+                    <img src="img/logoTF.png" alt="AL Tech Solutions Logo">
+                    <h2 class="logo-text">TWO FORCE</h2>
+            </div>
+            
+             <ul class="nav-links">
+                <li><a href="#" onclick="showHome()" id="">INICIO</a></li>
+                <li><a href="#" onclick="filterByGender('Hombre')">HOMBRE</a></li>
+                <li><a href="#" onclick="filterByGender('Mujer')">MUJER</a></li>
+            </ul>
+        </nav>
+        </nav>
+    </header>
+    <main id="app-container">
+        <section id="home-view" class="view">
+            <h1 class="main-title">TWO FORCE</h1>
+            <div class="gender-selection">
+                <div class="card male" onclick="filterByGender('Hombre')">
+                    <img src="img/hombre.png" alt="Hombres">
+                    <button class="btn-blue">HOMBRES</button>
+                    <!--<span>HOMBRE</span>-->
+                </div>
+                <div class="card female" onclick="filterByGender('Mujer')">
+                    <img src="img/mujer.png" alt="Mujeres">
+                    <button class="btn-pink">MUJERES</button>
+                    <!--<span>MUJER</span>-->
+                </div>
+            </div>
+        </section>
+
+        <section id="catalog-view" class="view hidden">
+            <h2 id="catalog-title" style="text-align: center;"></h2>
+            <div id="sections-wrapper">
+                </div>
+        </section>
+       <!-- Modal para imagen grande -->
+        <div id="image-modal" class="modal hidden">
+            <span id="close-modal">&times;</span>
+            <div id="modal-container" style="display:flex; gap:20px; justify-content:center; align-items:center;"></div>
+        </div>
+    </main>
+    <footer class="footer">
+        <p class="instagram">Síguenos en Instagram: </p>
+        <a href="https://www.instagram.com/_twoforce_?igsh=MXdqZjE1cDY5eHdxeA=="><span class="material-symbols-outlined">photo_camera</span></a>
+        <a href="https://www.instagram.com/_twoforce_?igsh=MXdqZjE1cDY5eHdxeA==">_twoforce_</a>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                
